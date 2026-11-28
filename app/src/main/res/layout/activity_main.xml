@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF"
+    android:padding="25dp">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="65dp" />
+
+    <ImageView
+        android:layout_width="169dp"
+        android:layout_height="170dp"
+        android:contentDescription="NU Logo"
+        android:scaleType="fitCenter"
+        android:src="@drawable/nu_logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="NU Ordering System"
+        android:textColor="#09275E"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome! Please login to continue."
+        android:textSize="13sp"
+        android:textColor="#777777"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/edtUsername"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Username"
+        android:singleLine="true"
+        android:inputType="text"
+        android:backgroundTint="#09275E"
+        android:layout_marginTop="35dp" />
+
+    <EditText
+        android:id="@+id/edtPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Password"
+        android:singleLine="true"
+        android:inputType="textPassword"
+        android:backgroundTint="#09275E"
+        android:layout_marginTop="15dp" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="LOGIN"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#09275E"
+        android:layout_marginTop="25dp" />
+
+</LinearLayout>
